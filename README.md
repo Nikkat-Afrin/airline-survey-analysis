@@ -2,7 +2,7 @@
 
 **An exploratory analysis of air-travel etiquette and passenger behavior from a 1,000+ respondent survey — what fliers consider rude, how behavior varies by demographics, and what it means for airline experience design.**
 
-![Python](https://img.shields.io/badge/Python-3.12-blue) ![Analysis](https://img.shields.io/badge/Analysis-EDA%20%2B%20Survey-orange)
+![Python](https://img.shields.io/badge/Python-3.12-blue) ![Analysis](https://img.shields.io/badge/Analysis-EDA%20%2B%20Survey-orange) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ---
 
